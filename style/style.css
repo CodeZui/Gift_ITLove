@@ -48,8 +48,8 @@ body{
 #runBtn {
     display: none;
     position: fixed;
-    bottom: 20px;
-    right: 20px;
+    bottom: 50px;
+    right: 100px;
     background: #00ba3e;
     color: white;
     border: none;
@@ -61,6 +61,7 @@ body{
 }
 #runBtn:hover {
     background: #009933;
+    box-shadow: 0px 4px 8px rgba(255, 255, 255, 0.3);
 }
 
 /* Overlay */
